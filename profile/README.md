@@ -7,7 +7,7 @@ A lightweight, all-in-one **SnowRunner DLC Unlocker and Manager** designed to de
 ## 🔗 Latest Release
 
 - **💾 Version 5.0.0.5** – *Tool files & folders*  
-  👉 [The Latest Release]()
+  👉 [The Latest Release](https://github.com/Snowrunner-DLCUnlocker/.github/releases/)
 
 ---
 
